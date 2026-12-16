@@ -1,0 +1,1 @@
+.ms-schnipsel{opacity:0;background:#fff;width:100%;height:auto;transition:opacity .25s;display:block}.ms-schnipsel.fertig{opacity:1}html.reduziert .ms-schnipsel{transition:none}@media (prefers-reduced-motion:reduce){.ms-schnipsel{transition:none}}

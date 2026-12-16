@@ -1,0 +1,1 @@
+var e=[`Mathe`,`Deutsch`,`Englisch`,`Französisch`,`Spanisch`,`Latein`,`Biologie`,`Chemie`,`Physik`,`Informatik`,`Geschichte`,`Politik`,`Erdkunde`,`Wirtschaft`,`Religion`,`Werte und Normen`,`Philosophie`,`Kunst`,`Musik`,`Sport`];export{e as t};

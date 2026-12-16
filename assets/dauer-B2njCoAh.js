@@ -1,0 +1,1 @@
+function e(e){if(e<60)return`${e} Min.`;let t=Math.floor(e/60),n=e%60;return n?`${t} Std. ${n} Min.`:`${t} Std.`}export{e as t};

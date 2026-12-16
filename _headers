@@ -1,0 +1,11 @@
+# Kopfzeilen für Cloudflare Pages. Die Inhaltsregeln (Content-Security-Policy) stehen in index.html.
+# X-Robots-Tag hält die Testadresse bis zur Veröffentlichung aus Suchmaschinen heraus.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  X-Frame-Options: DENY
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Robots-Tag: noindex, nofollow
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
