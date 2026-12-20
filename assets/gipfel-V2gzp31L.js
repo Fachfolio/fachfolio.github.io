@@ -1,0 +1,1 @@
+function e(){let t=new Date,n=t.getHours();document.documentElement.dataset.tageszeit=n>=5&&n<10?`morgen`:n<17&&n>=10?`tag`:n>=17&&n<22?`abend`:`nacht`;let r=(60-t.getMinutes())*6e4-t.getSeconds()*1e3+500;setTimeout(e,r)}e();var t=!0;export{t as GIPFEL};
