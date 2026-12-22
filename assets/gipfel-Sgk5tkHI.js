@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./schrift-DX8ZZAFn.js","./schrift-A4-JKFA8.css"])))=>i.map(i=>d[i]);
-import{ut as e}from"./index-B_bwHo0C.js";e(()=>import(`./schrift-DX8ZZAFn.js`),__vite__mapDeps([0,1]),import.meta.url).catch(()=>void 0);var t=!0;export{t as GIPFEL};
