@@ -1,7 +1,7 @@
 {
-  "name": "Fachfolio – Schul- und Lernplaner",
+  "name": "Fachfolio",
   "short_name": "Fachfolio",
-  "description": "Dein Schul- und Lernplaner, offline und ohne Konto.",
+  "description": "Dein Schul- und Lernplaner, offline und ohne Konto. Your school and study planner, offline and without an account.",
   "lang": "de",
   "dir": "ltr",
   "start_url": "./",
