@@ -1,1 +1,0 @@
-import{_c as e,an as t,vc as n}from"./index-EiduEglm.js";var r=(r,i)=>n(`p`,{class:`s-zeile leer-zeile`,"data-test":i},e(t(0).text,`s-kasten leer-bild`),n(`span`,{class:`s-text`},r));export{r as t};
