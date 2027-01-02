@@ -1,0 +1,1 @@
+import{ec as e,tc as t,tn as n}from"./index-A_0EdVaU.js";var r=(r,i)=>t(`p`,{class:`s-zeile leer-zeile`,"data-test":i},e(n(0).text,`s-kasten leer-bild`),t(`span`,{class:`s-text`},r));export{r as t};
