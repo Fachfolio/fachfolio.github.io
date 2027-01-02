@@ -1,0 +1,1 @@
+import{mc as e,pc as t,tn as n}from"./index-BvNmMC0J.js";var r=(r,i)=>e(`p`,{class:`s-zeile leer-zeile`,"data-test":i},t(n(0).text,`s-kasten leer-bild`),e(`span`,{class:`s-text`},r));export{r as t};
